@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriConnect AI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="login.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Floating Background -->
+
+    <div class="background">
+
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+
+        <div class="leaf leaf1">🌿</div>
+        <div class="leaf leaf2">🍃</div>
+        <div class="leaf leaf3">🌱</div>
+
+    </div>
+
+    <div class="container">
+
+        <!-- LEFT SECTION -->
+
+        <div class="left-panel">
+
+            <div class="content">
+
+                <h1>
+
+                    🌾 AgriConnect AI
+
+                </h1>
+
+                <h2 id="typingText"></h2>
+
+                <p>
+
+                    Helping Indian farmers choose the best crops,
+                    fertilizer recommendations and the best market
+                    to maximize profits using Artificial Intelligence.
+
+                </p>
+
+                <div class="image-box">
+
+                    <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=900&q=80"
+                        alt="Indian Farmer">
+
+                </div>
+
+                <div class="feature-grid">
+
+                    <div class="feature-card">
+
+                        🌱
+
+                        <h3>Crop Recommendation</h3>
+
+                        <p>Best crop based on soil & weather</p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        🧪
+
+                        <h3>Fertilizer Guide</h3>
+
+                        <p>Stage-wise fertilizer suggestions</p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        📈
+
+                        <h3>AI Market Advisor</h3>
+
+                        <p>Predict best selling price</p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        ☁
+
+                        <h3>Weather</h3>
+
+                        <p>Live weather updates</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+
+        <div class="right-panel">
+
+            <div class="login-card">
+
+                <div class="logo">
+
+                    🌾
+
+                </div>
+
+                <h2>
+
+                    Welcome Back
+
+                </h2>
+
+                <p>
+
+                    Sign in to continue
+
+                </p>
+
+                <!-- Toggle -->
+
+                <div class="toggle-buttons">
+
+                    <button class="active" id="loginBtn">
+
+                        Login
+
+                    </button>
+
+                    <button id="signupBtn">
+
+                        Sign Up
+
+                    </button>
+
+                </div>
+
+                <!-- Login Form -->
+
+                <form id="loginForm">
+
+                    <div class="input-group">
+
+                        <label>User Role</label>
+
+                        <select id="role">
+
+                            <option value="">Select Role</option>
+
+                            <option>Farmer</option>
+
+                            <option>Marketplace Owner</option>
+
+                            <option>Admin</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Email</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input type="email"
+                                id="email"
+                                placeholder="Enter Email">
+
+                        </div>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Password</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input type="password"
+                                id="password"
+                                placeholder="Enter Password">
+
+                            <span id="togglePassword">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="options">
+
+                        <label>
+
+                            <input type="checkbox">
+
+                            Remember Me
+
+                        </label>
+
+                        <a href="#">
+
+                            Forgot Password?
+
+                        </a>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="main-btn">
+
+                        Login
+
+                    </button>
+
+                </form>
+
+                <!-- Signup -->
+
+                <form id="signupForm" class="hide">
+
+                    <div class="input-group">
+
+                        <label>Full Name</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Full Name">
+
+                        </div>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Email</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="signupEmail"
+                                placeholder="Email">
+
+                        </div>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Password</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="signupPassword"
+                                placeholder="Password">
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        class="main-btn"
+                        type="submit">
+
+                        Create Account
+
+                    </button>
+
+                </form>
+
+                <div
+                    class="loading"
+                    id="loading">
+
+                    <div class="loader"></div>
+
+                    <p>
+
+                        Authenticating...
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>
